@@ -1,0 +1,37 @@
+node_modules/
+client/dist/
+.env
+*.traineddata
+server/data/notes.json
+server/data/uploads/
+.DS_Store
+Thumbs.db
+
+
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Build files
+client/dist/
+server/dist/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+.venv/
+venv/
+*.pyc
+
+# Temporary files
+temp/
+uploads/
+*.log
+
+# IDE
+.vscode/
